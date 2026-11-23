@@ -56,4 +56,17 @@ public class FirstPersonController : MonoBehaviour
 
         _controller.Move(velocity * Time.deltaTime);
     }
+
+    public void ChangeSpeed(int a)
+    {
+        if (a == 0)
+        {
+            _speed = 5f;
+        }
+        else if (a == 1)
+        {
+            _speed = 10f;
+        }
+
+    }
 }
