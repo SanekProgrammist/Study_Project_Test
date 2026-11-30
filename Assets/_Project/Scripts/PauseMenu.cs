@@ -49,4 +49,10 @@ public class PauseMenu : MonoBehaviour
         Time.timeScale = 1f;  // иначе новая сцена загрузится замороженной
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
+
+    public void ExitToMainMenu()
+    {
+        Time.timeScale = 1f;  
+        SceneManager.LoadScene("MainMenu");
+    }
 }
